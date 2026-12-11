@@ -194,6 +194,34 @@
       ]
     },
     {
+      "name": "dsh-tool-serverspace",
+      "title": {
+        "en": "Serverspace (balance, servers, MCP)",
+        "ru": "Serverspace (баланс, серверы, MCP)"
+      },
+      "description": {
+        "en": "Serverspace cloud monitoring: balance, active servers and MCP tools — read-only tool, plus a balance card in the sidebar and key configuration in settings",
+        "ru": "Мониторинг облака Serverspace: баланс, серверы и MCP-инструменты — инструмент только для чтения, плюс карточка баланса в сайдбаре и ввод ключа в настройках"
+      },
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-tool-serverspace",
+      "repository": {
+        "url": "https://github.com/DrSmerch-git/dsh-plugins",
+        "directory": "plugins/dsh-tool-serverspace"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796972906,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DrSmerch-git/dsh-plugins",
+            "commit": "f90c661767b5b2b4794f439190efd26981d09a7e",
+            "path": "plugins/dsh-tool-serverspace"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-web-search-searxng",
       "title": {
         "en": "dsh-web-search-searxng"
