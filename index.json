@@ -191,12 +191,12 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1797076630,
+          "version": "0.5.0",
+          "publishTimestamp": 1797083691,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "5150dd396a2c8c70f2ec89f8799f2bc6671af688",
+            "commit": "825cbb753383685168588db1f7c4834d593a394f",
             "path": "plugins/dsh-tool-redmadrouter"
           }
         }
