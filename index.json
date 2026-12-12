@@ -19,6 +19,7 @@
         "en": "Keep a chat route's request body inside a small budget: a turn-aware image window plus pressure compaction at a threshold suited to the body size",
         "ru": "Держит облачный маршрут в небольших размерах тела запроса: окно картинок, привязанное к ходам (самые старые отгружаются заглушками), и сжатие истории по порогу, подобранному под размер тела, а не под окно контекста"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNsb3VkIHJlcXVlc3QgYnVkZ2V0Ij4KICA8cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjM1IiByeD0iOSIgZmlsbD0iIzFiMjEzMCIvPgogIDxwYXRoIGQ9Ik0xMS4yODIgMjQuNzE4QTkuNSA5LjUgMCAxIDEgMjQuNzE4IDI0LjcxOCIgc3Ryb2tlPSIjRjJCMDM2IiBzdHJva2Utb3BhY2l0eT0iMC4zNCIgc3Ryb2tlLXdpZHRoPSI0LjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMS4yODIgMjQuNzE4QTkuNSA5LjUgMCAxIDEgMjEuNTU5IDkuMTkyIiBzdHJva2U9IiNGMkIwMzYiIHN0cm9rZS13aWR0aD0iNC4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyMS41NTkiIGN5PSI5LjE5MiIgcj0iMy40IiBmaWxsPSIjRjJCMDM2Ii8+Cjwvc3ZnPgo=",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-cloud-budget",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -45,6 +46,7 @@
       "description": {
         "en": "Russian corrections for the DeepSeek Harness Web UI: fixes the wording DSH ships"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJ1c3NpYW4gbGFuZ3VhZ2UgcGFjayI+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiMxZjVmYmYiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNmZmZmZmYiPlJVPC90ZXh0Pgo8L3N2Zz4K",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-locale-ru",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -97,6 +99,7 @@
       "description": {
         "en": "Personal cross-session, cross-workspace notes: short distilled fragments kept in ~/.dsh/notes, attached on demand, with a notebook panel in the composer"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik5vdGVzIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFkZ2UiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZDNjNGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0RGOTIwMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0icGFnZSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmZmZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjFGNEY4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgPCEtLSBUaGUgcm91bmRlZCBzaGFwZSBsaXZlcyBpbiB0aGUgYmFkZ2UgaXRzZWxmOiB0aGUgcGx1Z2luIGxpc3QgZHJhd3MgdGhlCiAgICAgICBpY29uIGFzLWlzLCBzbyB0aGUgdHJhbnNwYXJlbnQgY29ybmVycyBjYXJyeSB0aGUgcm91bmRpbmcuIC0tPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI2JhZGdlKSIvPgoKICA8IS0tIE5vdGVib29rIHBhZ2Ugd2l0aCBpdHMgYmluZGluZyBzdHJpcC4gLS0+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzMiIGhlaWdodD0iNDAiIHJ4PSI0IiBmaWxsPSJ1cmwoI3BhZ2UpIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iOCIgaGVpZ2h0PSI0MCIgcng9IjQiIGZpbGw9IiNGRkQ5OEEiLz4KICA8cmVjdCB4PSIyMCIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjQwIiBmaWxsPSIjRkZEOThBIi8+CgogIDwhLS0gU3BpcmFsIHJpbmdzIGNyb3NzaW5nIHRoZSBiaW5kaW5nLiAtLT4KICA8ZyBmaWxsPSIjQjQ2OTBFIj4KICAgIDxyZWN0IHg9IjEzIiB5PSIxOSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjMuMiIgcng9IjEuNiIvPgogICAgPHJlY3QgeD0iMTMiIHk9IjMwLjQiIHdpZHRoPSIxMyIgaGVpZ2h0PSIzLjIiIHJ4PSIxLjYiLz4KICAgIDxyZWN0IHg9IjEzIiB5PSI0MS44IiB3aWR0aD0iMTMiIGhlaWdodD0iMy4yIiByeD0iMS42Ii8+CiAgPC9nPgoKICA8IS0tIFdyaXR0ZW4gbGluZXMuIC0tPgogIDxnIGZpbGw9IiM4QTk0QTYiPgogICAgPHJlY3QgeD0iMjgiIHk9IjIwIiB3aWR0aD0iMTciIGhlaWdodD0iMy4yIiByeD0iMS42Ii8+CiAgICA8cmVjdCB4PSIyOCIgeT0iMjgiIHdpZHRoPSIxNyIgaGVpZ2h0PSIzLjIiIHJ4PSIxLjYiLz4KICAgIDxyZWN0IHg9IjI4IiB5PSIzNiIgd2lkdGg9IjExIiBoZWlnaHQ9IjMuMiIgcng9IjEuNiIvPgogIDwvZz4KCiAgPCEtLSBCb29rbWFyayByaWJib24uIC0tPgogIDxwYXRoIGQ9Ik00MCAxMmg2djEzbC0zLTIuOC0zIDIuOHoiIGZpbGw9IiNFNDU3MkUiLz4KPC9zdmc+Cg==",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-notes",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -123,6 +126,7 @@
       "description": {
         "en": "Spell suggestions in the chat composer: right-click a misspelled word for fixes from a bundled Hunspell dictionary and keep a personal word list"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxMiIgZmlsbD0iIzFmMjQzMCIvPgogIDx0ZXh0IHg9IjE4IiB5PSI0MCIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2Y5ZmFmYiI+QWE8L3RleHQ+CiAgPHBhdGggZD0iTTEyIDQ4IHE1IC02IDEwIDAgdDEwIDAgdDEwIDAgdDEwIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U1NDg0ZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNNDQgNDQgbDUgNSBsMTAgLTExIiBmaWxsPSJub25lIiBzdHJva2U9IiM0NmE3NTgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-spell-suggest",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -149,6 +153,7 @@
       "description": {
         "en": "Call the models installed in Ollama on this machine (text and vision) as one tool, with no per-machine configuration"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkxvY2FsIExMTSI+CiAgPHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSIzNSIgaGVpZ2h0PSIzNSIgcng9IjkiIGZpbGw9IiMxYjIxMzAiLz4KICA8ZyBzdHJva2U9IiM5ZDdiZjMiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTEzIDcuNHYyLjhNMTggNy40djIuOE0yMyA3LjR2Mi44Ii8+CiAgICA8cGF0aCBkPSJNMTMgMjUuOHYyLjhNMTggMjUuOHYyLjhNMjMgMjUuOHYyLjgiLz4KICAgIDxwYXRoIGQ9Ik03LjQgMTNoMi44TTcuNCAxOGgyLjhNNy40IDIzaDIuOCIvPgogICAgPHBhdGggZD0iTTI1LjggMTNoMi44TTI1LjggMThoMi44TTI1LjggMjNoMi44Ii8+CiAgPC9nPgogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNC41IiBmaWxsPSIjMjQyYzNmIiBzdHJva2U9IiM5ZDdiZjMiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHBhdGggZD0iTTE0LjYgMTQuNGg2LjhhMS45IDEuOSAwIDAgMSAxLjkgMS45djMuNGExLjkgMS45IDAgMCAxLTEuOSAxLjloLTMuM2wtMi42IDIuMnYtMi4yaC0wLjlhMS45IDEuOSAwIDAgMS0xLjktMS45di0zLjRhMS45IDEuOSAwIDAgMSAxLjktMS45eiIgZmlsbD0iIzlkN2JmMyIvPgogIDxnIGZpbGw9IiMxYjIxMzAiPgogICAgPGNpcmNsZSBjeD0iMTYuNiIgY3k9IjE4IiByPSIwLjk1Ii8+CiAgICA8Y2lyY2xlIGN4PSIxOC45IiBjeT0iMTgiIHI9IjAuOTUiLz4KICAgIDxjaXJjbGUgY3g9IjIxLjIiIGN5PSIxOCIgcj0iMC45NSIvPgogIDwvZz4KPC9zdmc+Cg==",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-tool-local-llm",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -205,6 +210,7 @@
         "en": "Serverspace cloud monitoring: balance, active servers and MCP tools — read-only tool, plus a balance card in the sidebar and key configuration in settings",
         "ru": "Мониторинг облака Serverspace: баланс, серверы и MCP-инструменты — инструмент только для чтения, плюс карточка баланса в сайдбаре и ввод ключа в настройках"
       },
+      "icon": "data:image/png;base64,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",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-tool-serverspace",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -231,6 +237,7 @@
       "description": {
         "en": "SearXNG-backed web search provider for the DeepSeek Harness web seam (ctx.web)"
       },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNlYXJYTkciPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzNCIgcng9IjkiIGZpbGw9IiMwRjFEMkIiLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI3LjUiIHN0cm9rZT0iIzRBREU4MCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz4KICA8cGF0aCBkPSJNMjEuOCAyMS44IEwyOCAyOCIgc3Ryb2tlPSIjNEFERTgwIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMi4yIiBmaWxsPSIjNEFERTgwIi8+CiAgPHBhdGggZD0iTTE2IDEwLjZWMTMuOE0xNiAxOC4yVjIxLjRNMTAuNiAxNkgxMy44TTE4LjIgMTZIMjEuNCIgc3Ryb2tlPSIjNEFERTgwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjc1Ii8+Cjwvc3ZnPgo=",
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-web-search-searxng",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
@@ -245,6 +252,35 @@
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
             "commit": "1c44af4ed2ca7b9cb2a492f14523298d678b7ae7",
             "path": "plugins/dsh-web-search-searxng"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-skill-comfy-local",
+      "title": {
+        "en": "ComfyUI local (skill)",
+        "ru": "ComfyUI локально (скил)"
+      },
+      "description": {
+        "en": "Bundles the comfy-local skill: local image generation through ComfyUI on this machine — server start, model routing by capability, known pitfalls and a mandatory visual check",
+        "ru": "Пакет со скилом comfy-local: локальная генерация изображений через ComfyUI на этой машине — запуск сервера, выбор модели по возможностям, известные грабли и обязательный визуальный контроль"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNraWxsIj4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNCIgZmlsbD0iIzJDM0U2NiIvPgogIDxwYXRoIGQ9Ik0xNSAyMGE0IDQgMCAwIDEgNC00aDIydjMySDE5YTQgNCAwIDAgMS00LTR6IiBmaWxsPSIjRjZGMkU3Ii8+CiAgPHBhdGggZD0iTTQxIDE2aDd2MzJoLTd6IiBmaWxsPSIjRENEMkJDIi8+CiAgPHBhdGggZD0iTTIyIDI3aDEzTTIyIDMzaDEzTTIyIDM5aDkiIHN0cm9rZT0iIzJDM0U2NiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC41NSIvPgogIDxwYXRoIGQ9Ik00NCAxMGg5djEybC00LjUtMy40TDQ0IDIyeiIgZmlsbD0iI0M5QTIyNyIvPgo8L3N2Zz4K",
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/skills/dsh-skill-comfy-local",
+      "repository": {
+        "url": "https://github.com/DrSmerch-git/dsh-plugins",
+        "directory": "skills/dsh-skill-comfy-local"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797066260,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DrSmerch-git/dsh-plugins",
+            "commit": "5c34ecda71bbebcdf8d152829c5475a5677ed12d",
+            "path": "skills/dsh-skill-comfy-local"
           }
         }
       ]
