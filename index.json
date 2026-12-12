@@ -284,6 +284,35 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-skill-dsh-plugin-dev-ru",
+      "title": {
+        "en": "DSH plugin development (skill)",
+        "ru": "Разработка плагинов DSH (скил)"
+      },
+      "description": {
+        "en": "The dsh-plugin-dev-ru skill: authoring DeepSeek Harness plugins and bundles — plugin forms and lifecycle, services and inject, events, Schemastery config, model tools and tools/* policies, LLM adapters, packaging and layered composition",
+        "ru": "Скил dsh-plugin-dev-ru: разработка плагинов и bundle DeepSeek Harness — форма плагина и жизненный цикл, сервисы и inject, события, Schemastery-конфиг, инструменты и политики tools/*, LLM-адаптеры, упаковка и слои композиции"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRTSCBwbHVnaW4gZGV2ZWxvcG1lbnQiPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjMUYyNDMwIi8+CiAgPHBhdGggZD0iTTE2IDE4aDE4YTYgNiAwIDAgMSA2IDZ2MjRIMjJhNiA2IDAgMCAxLTYtNnoiIGZpbGw9IiNGNkYyRTciLz4KICA8cGF0aCBkPSJNNDAgMjRoNnYyNGgtNnoiIGZpbGw9IiNEQ0QyQkMiLz4KICA8cGF0aCBkPSJNMjIgMjhoMTJNMjIgMzRoMTJNMjIgNDBoOCIgc3Ryb2tlPSIjNUI2NDcyIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjYiLz4KICA8cGF0aCBkPSJNNDQgMTRsMyAzLTkgOS0zLTN6IiBmaWxsPSIjRjJCMDNBIi8+CiAgPHBhdGggZD0iTTQwIDI2bDQtNCIgc3Ryb2tlPSIjRjJCMDNBIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iNDYiIGN5PSIxMiIgcj0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjJCMDNBIiBzdHJva2Utd2lkdGg9IjIuMiIvPgo8L3N2Zz4=",
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/skills/dsh-plugin-dev-ru",
+      "repository": {
+        "url": "https://github.com/DrSmerch-git/dsh-plugins",
+        "directory": "skills/dsh-plugin-dev-ru"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797076014,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DrSmerch-git/dsh-plugins",
+            "commit": "e8564aa36278e625e56c667446da73847b67fd24",
+            "path": "skills/dsh-plugin-dev-ru"
+          }
+        }
+      ]
     }
   ]
 }
