@@ -24,12 +24,12 @@
       },
       "versions": [
         {
-          "version": "0.3.2",
-          "publishTimestamp": 1793774821,
+          "version": "0.4.0",
+          "publishTimestamp": 1797059544,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "1c44af4ed2ca7b9cb2a492f14523298d678b7ae7",
+            "commit": "3d70d8908b95714cc268e6eb68b6c942a90ea9d7",
             "path": "plugins/dsh-cloud-budget"
           }
         }
