@@ -12,10 +12,12 @@
     {
       "name": "dsh-cloud-budget",
       "title": {
-        "en": "dsh-cloud-budget"
+        "en": "Cloud request budget",
+        "ru": "Бюджет облачного запроса"
       },
       "description": {
-        "en": "Keep a chat route's request body inside a small budget: a turn-aware image window plus pressure compaction at a threshold suited to the body size"
+        "en": "Keep a chat route's request body inside a small budget: a turn-aware image window plus pressure compaction at a threshold suited to the body size",
+        "ru": "Держит облачный маршрут в небольших размерах тела запроса: окно картинок, привязанное к ходам (самые старые отгружаются заглушками), и сжатие истории по порогу, подобранному под размер тела, а не под окно контекста"
       },
       "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-cloud-budget",
       "repository": {
@@ -24,12 +26,12 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1797059544,
+          "version": "0.4.1",
+          "publishTimestamp": 1797059647,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "3d70d8908b95714cc268e6eb68b6c942a90ea9d7",
+            "commit": "38bf3ecaf51eb9c4af1246f6f7e3adaed35fd31f",
             "path": "plugins/dsh-cloud-budget"
           }
         }
