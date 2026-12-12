@@ -263,24 +263,24 @@
         "ru": "ComfyUI локально (скил)"
       },
       "description": {
-        "en": "Bundles the comfy-local skill: local image generation through ComfyUI on this machine — server start, model routing by capability, known pitfalls and a mandatory visual check",
-        "ru": "Пакет со скилом comfy-local: локальная генерация изображений через ComfyUI на этой машине — запуск сервера, выбор модели по возможностям, известные грабли и обязательный визуальный контроль"
+        "en": "The comfy-local skill: local image generation through ComfyUI on this machine — server start, model routing by capability, known pitfalls and a mandatory visual check",
+        "ru": "Скил comfy-local: локальная генерация изображений через ComfyUI на этой машине — запуск сервера, выбор модели по возможностям, известные грабли и обязательный визуальный контроль"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNraWxsIj4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNCIgZmlsbD0iIzJDM0U2NiIvPgogIDxwYXRoIGQ9Ik0xNSAyMGE0IDQgMCAwIDEgNC00aDIydjMySDE5YTQgNCAwIDAgMS00LTR6IiBmaWxsPSIjRjZGMkU3Ii8+CiAgPHBhdGggZD0iTTQxIDE2aDd2MzJoLTd6IiBmaWxsPSIjRENEMkJDIi8+CiAgPHBhdGggZD0iTTIyIDI3aDEzTTIyIDMzaDEzTTIyIDM5aDkiIHN0cm9rZT0iIzJDM0U2NiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC41NSIvPgogIDxwYXRoIGQ9Ik00NCAxMGg5djEybC00LjUtMy40TDQ0IDIyeiIgZmlsbD0iI0M5QTIyNyIvPgo8L3N2Zz4K",
-      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/skills/dsh-skill-comfy-local",
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/skills/comfy-local",
       "repository": {
         "url": "https://github.com/DrSmerch-git/dsh-plugins",
-        "directory": "skills/dsh-skill-comfy-local"
+        "directory": "skills/comfy-local"
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797066260,
+          "publishTimestamp": 1797067859,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "5c34ecda71bbebcdf8d152829c5475a5677ed12d",
-            "path": "skills/dsh-skill-comfy-local"
+            "commit": "97e271a4a3a1d639a67271e515d716a020ba4098",
+            "path": "skills/comfy-local"
           }
         }
       ]
