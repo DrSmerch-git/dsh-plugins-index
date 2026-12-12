@@ -54,12 +54,12 @@
       },
       "versions": [
         {
-          "version": "0.3.2",
-          "publishTimestamp": 1794366313,
+          "version": "0.4.0",
+          "publishTimestamp": 1797089653,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "032bad1cf71b2fa916bf76b88d46b4f3b999def8",
+            "commit": "8e29bde4a3cf142f035555dd167399932998d5c8",
             "path": "plugins/dsh-locale-ru"
           }
         }
