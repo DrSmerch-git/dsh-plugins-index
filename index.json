@@ -108,12 +108,12 @@
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "publishTimestamp": 1797084584,
+          "version": "0.2.5",
+          "publishTimestamp": 1797084811,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "2fec6ee969d28c37730ac1d56128092523155702",
+            "commit": "798a505c10e8eaf6d6512323a406ac65307e3a94",
             "path": "plugins/dsh-notes"
           }
         }
