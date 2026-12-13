@@ -162,12 +162,12 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1797055907,
+          "version": "0.1.3",
+          "publishTimestamp": 1797169576,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "e2572a917fdff977dcca5ef0930ccad51a533aea",
+            "commit": "b70b95c5fa9e919c6faa285085f40ad7f4a3f26b",
             "path": "plugins/dsh-tool-local-llm"
           }
         }
