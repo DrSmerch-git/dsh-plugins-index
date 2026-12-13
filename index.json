@@ -305,12 +305,12 @@
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1797087673,
+          "version": "1.0.3",
+          "publishTimestamp": 1797164353,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "2d94d557f49315dd46252d4861ed5b7eb84bd27f",
+            "commit": "2c093c7493f722c567ad39b6c3b6d9741067069a",
             "path": "skills/dsh-plugin-dev-ru"
           }
         }
