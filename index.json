@@ -249,12 +249,12 @@
       },
       "versions": [
         {
-          "version": "0.1.5",
-          "publishTimestamp": 1797171083,
+          "version": "0.2.0",
+          "publishTimestamp": 1797257807,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "0936a439beb4ba68bc1e7bf0b3b455c2043885cb",
+            "commit": "1b8078677224b7efb048aa3c948c81c6c7c27035",
             "path": "plugins/dsh-tool-serverspace"
           }
         }
