@@ -344,6 +344,35 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-skill-writing-plans-ru",
+      "title": {
+        "en": "Writing plans (skill)",
+        "ru": "Планы работы (скил)"
+      },
+      "description": {
+        "en": "The writing-plans-ru skill: how to write an implementation plan another agent can execute — plans as decisions, Interfaces, verifiable steps, Review Focus, self-review",
+        "ru": "Скил writing-plans-ru: как писать план реализации, который выполнит другой агент — план как решения, Interfaces, шаги с проверкой, Review Focus, самопроверка"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YjZiZmIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxyZWN0IHg9IjQiIHk9IjMiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxOCIgcng9IjIuNSIvPgogIDxwYXRoIGQ9Ik04IDhoOCIvPgogIDxwYXRoIGQ9Ik04IDEyaDgiLz4KICA8cGF0aCBkPSJNOCAxNmg0Ii8+CiAgPHBhdGggZD0iTTE0LjUgMTcuNWwxLjUgMS41IDIuNS0yLjUiLz4KPC9zdmc+Cg==",
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/skills/writing-plans-ru",
+      "repository": {
+        "url": "https://github.com/DrSmerch-git/dsh-plugins",
+        "directory": "skills/writing-plans-ru"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797301995,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DrSmerch-git/dsh-plugins",
+            "commit": "4fdc2f443a2b12e468dac8ca3579433a4a8895ab",
+            "path": "skills/writing-plans-ru"
+          }
+        }
+      ]
     }
   ]
 }
