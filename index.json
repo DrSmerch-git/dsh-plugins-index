@@ -176,6 +176,35 @@
       ]
     },
     {
+      "name": "dsh-tool-egress",
+      "title": {
+        "en": "Egress (rules via API)",
+        "ru": "Egress: правила через API"
+      },
+      "description": {
+        "en": "Manage the Egress service through its local named pipe: status, policy, rules, mode and learning.",
+        "ru": "Управление службой Egress через локальный именованный канал: статус, политика, правила, режим и обучение."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0zMiA4IDUxIDE2djE0YzAgMTEtNyAxOS0xOSAyNkMyMCA0OSAxMyA0MSAxMyAzMFYxNnoiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMjMgMjRoMThNMjMgMzJoMTRNMjMgNDBoMTgiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjhmYWZjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "homepage": "https://github.com/DrSmerch-git/dsh-plugins/tree/main/plugins/dsh-tool-egress",
+      "repository": {
+        "url": "https://github.com/DrSmerch-git/dsh-plugins",
+        "directory": "plugins/dsh-tool-egress"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797866635,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DrSmerch-git/dsh-plugins",
+            "commit": "479f9e5f6002747439362f9ac8303c55fda1ba04",
+            "path": "plugins/dsh-tool-egress"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-tool-local-llm",
       "title": {
         "en": "dsh-tool-local-llm"
