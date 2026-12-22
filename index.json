@@ -193,12 +193,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1797867589,
+          "version": "0.1.2",
+          "publishTimestamp": 1797953595,
           "source": {
             "type": "git",
             "url": "https://github.com/DrSmerch-git/dsh-plugins",
-            "commit": "7b5239e960f8b21fb2b2cd26d09cab5dfef5ba8e",
+            "commit": "c34b2bfd36f736d5ec4127cbb7a37e8888630c00",
             "path": "plugins/dsh-tool-egress"
           }
         }
